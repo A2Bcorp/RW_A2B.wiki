@@ -41,3 +41,15 @@ This will also work for all other buildings that can store items which may also 
 
 ![Filling hoppers](http://i.imgur.com/Y3rmJSO.png)
 
+
+
+
+
+
+
+
+
+
+
+
+
