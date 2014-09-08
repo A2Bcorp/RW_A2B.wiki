@@ -3,7 +3,9 @@
 ## Basics
 After researching 'A2B Conveyor Belts', you will unlock 5 basic belt elements: straight belts, curves, loaders, unloaders and splitters.
 
-To transport things you will always need a **Loader** and an **Unloader**. The loader is similar to a hopper and you can configure what items should be able to be loaded. The unloader places the things on the belt onto the position in front of it.
+To transport things you will always need a **Loader** and an **Unloader**. The loader is similar to a hopper and you can configure what items should be able to be loaded. The unloader places the things on the belt onto the position in front of it. 
+
+Items on an 'active' belt are inaccessible to your colonists. By default, 'offline' belts automatically release their items which become accessible to your colonists - this will happen if you switch off the belt element manually or if the power loss is unexpected (e.g. solar flare, power failure, etc ...). You can forbid items on an 'offline' belt manually if you want to ensure that they remain in place until the power is back on.
 
 ### A straight belt
 The straight belt simply transports the items in the direction the arrow points, nothing more.
@@ -30,7 +32,7 @@ By selecting the selector you can configure which items the select accepts. _Acc
 ![selector](http://i.imgur.com/meb7v0v.png)
 
 ### Teleporter
-A highly advanced piece of technology that allows the items to skip one tile and be transported to the corresponding receiver building. This allows your colonists to cross a belt line (you could also transport things through walls, have two belt line crossing each other, etc ...).
+A highly advanced piece of technology that allows the items to skip one tile and be transported to the corresponding receiver building. This allows your colonists to cross a belt line (you could also transport things through walls, have two belt lines crossing each other, etc ...).
 Every transporter needs a receiver endpoint that needs to be properly aligned. There must be an exact one tile distance between the two buildings. Please note that teleporters move their items slower than the corresponding straight belt buildings.
 
 ![Teleporter](http://i.imgur.com/8jxQwzS.png)
