@@ -40,3 +40,4 @@ As noted above the unloader can also be used to fill hoppers without needing you
 This will also work for all other buildings that can store items which may also include buildings of another modification.
 
 ![Filling hoppers](http://i.imgur.com/Y3rmJSO.png)
+
