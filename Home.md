@@ -1,7 +1,7 @@
 # Tutorial
 
 ## Basics
-After researching 'A2B Conveyor Belts', you will unlock 5 basic belt elements: straight belts, curves, loaders, unloaders and splitters.
+After researching _A2B Conveyor Belts_, you will unlock 5 basic belt elements: straight belts, curves, loaders, unloaders and splitters.
 
 To transport things you will always need a **Loader** and an **Unloader**. The loader is similar to a hopper and you can configure what items should be able to be loaded. The unloader places the things on the belt onto the position in front of it. 
 
@@ -23,7 +23,7 @@ The splitter will distribute the items evenly into two directions. The small arr
 ![Splitter](http://i.imgur.com/4MaCkQp.png)
 
 ## Advanced
-The buildings shown above are nice but they are a bit useless on their own. This section shows some advance buildings and their usages. Note that these elements require some extra research to be unlocked.
+The buildings shown above are nice but they are a bit useless on their own. This section shows some advance buildings and their usages. Note that these elements require some extra research to be unlocked (_A2B Conveyor Belts [+]_)
 
 ### Selector
 The selector can be used to choose the destination of the item that is being transported. The two small arrows denote where incoming belts should attach.
