@@ -44,7 +44,13 @@ This will also work for all other buildings that can store items which may also 
 ![Filling hoppers](http://i.imgur.com/Y3rmJSO.png)
 
 
+## Additional tips & trick
 
+1) All the belt elements described above have been designed to have distinct and complementary characteristics. Hence, you can achieve very complex designs and sorting logic if you **combine these different elements in smart ways**. 
+
+2) All items are ready for your colonists to haul when they come out of the Unloader. That also includes rock and slag chunks. In some cases however, you may want to stop your colonists from grabbing these material right away. To do so, the easiest is to set the item in front of the Unloader to **forbidden** or **cancel the hauling target** (if chunks) so that your colonists won't touch it. Everything else will then nicely pile up on the belt. 
+
+Alternatively, you can also design a storage zone at the exit of your belt. If it has the same priority than the belt Loaders, then colonists won't touch it !
 
 
 
