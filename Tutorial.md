@@ -1,5 +1,3 @@
-# Tutorial
-
 ## Basics
 After researching _A2B Conveyor Belts_, you will unlock 5 basic belt elements: straight belts, curves, loaders, unloaders and splitters.
 
