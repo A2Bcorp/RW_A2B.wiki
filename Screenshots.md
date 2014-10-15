@@ -1,6 +1,6 @@
 Below are a couple of in-game screen shots to illustrate possible uses for the A2B system. The range of applications is of course only bounded by your imagination - these examples are merely intended to get you thinking about what YOU will do with the A2B system !
 
-## Semi-automated farms ##
+## 1) Semi-automated farms ##
 
 In this example, A2B Conveyor Belts are used to carry freshly harvested potatoes, berries and cotton cloth to a) the kitchen area and b) the tailor bench. 
 
