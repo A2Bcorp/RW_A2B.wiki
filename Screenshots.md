@@ -4,9 +4,15 @@ Below are a couple of in-game screen shots to illustrate possible uses for the A
 
 In this example, A2B Conveyor Belts are used to carry freshly harvested potatoes, berries and cotton cloth to a) the kitchen area and b) the tailor bench. 
 
+![Ex1_overview](https://github.com/noone57/RW_A2B/blob/master/Screenshots/Ex1_overview.png)
+
 Two Loaders feed a single belt line to the South of the field area. Having multiple Loaders for a single belt line can become very useful when you have multiple haulers-colonists. If you have one 1 Loader, it will be booked by the first hauler, and the other haulers will then carry the food/cloth all the way to the far-away stockpile. Having two Loaders (or more) ensures that one will be free at all times.
 
 The belt line goes underground and around the South side of the colony's living quarters. It then delivers cloth next to the tailor bench and food next to the kitchen (via a Selector unit set-up appropriately). Teleporter/Receiver pairs are used to maintain easy colonist passage throughout the colony, and also to 'go underground' without creating an opening in the mountain (i.e. no new possible raiders entry point!). 
+
+![Ex1_fields](https://github.com/noone57/RW_A2B/blob/master/Screenshots/Ex1_cotton_fields.png)
+
+![Ex1_tailor_bench](https://github.com/noone57/RW_A2B/blob/master/Screenshots/Ex1_tailor_bench.png)
 
 ### Some points about stockpile priorities ###
 
