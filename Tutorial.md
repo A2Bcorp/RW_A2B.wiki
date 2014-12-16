@@ -30,14 +30,14 @@ By selecting the selector you can configure which items the select accepts. _Acc
 ![selector](http://i.imgur.com/meb7v0v.png)
 
 ### Teleporter
-A highly advanced piece of technology that allows the items to skip one tile and be transported to the corresponding receiver building. This allows your colonists to cross a belt line (you could also transport things through walls, have two belt lines crossing each other, etc ...).
-Every transporter needs a receiver endpoint that needs to be properly aligned. There must be an exact one tile distance between the two buildings. Please note that teleporters move their items slower than the corresponding straight belt buildings.
+A highly advanced piece of technology that allows the items to skip one tile (or more!) and be transported to the corresponding receiver building. This allows your colonists to cross a belt line (you could also transport things through walls, have belt lines crossing each other, etc ...).
+Every transporter needs a receiver endpoint that needs to be properly aligned. Please note that teleporters move their items slower than the corresponding straight belt buildings.
 
 ![Teleporter](http://i.imgur.com/8jxQwzS.png)
 
 ### Filling hoppers
 As noted above the unloader can also be used to fill hoppers without needing your colonists. Just connect a belt directly to the hopper, the orientation of the hopper or the unloader is not important.
-This will also work for all other buildings that can store items which may also include buildings of another modification.
+This will also work for all other buildings that can store items which may also include buildings of another mod.
 
 ![Filling hoppers](http://i.imgur.com/Y3rmJSO.png)
 
