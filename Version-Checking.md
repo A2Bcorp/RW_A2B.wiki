@@ -1,5 +1,3 @@
-# Version Checking
-
 Version strings can be split into 3 components: Major, Minor, and Build. Example:
 
 **Version string:** `0.11.1`
